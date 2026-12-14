@@ -1,13 +1,13 @@
 # EPC Pipeline & Tender Intelligence — PT Modern Jaya Konstruksi
 
 **Power BI business intelligence for pipeline visibility, tender tracking, and
-commercial performance, built end to end: real company data, semantic model, DAX
+commercial performance, built end to end: company data, semantic model, DAX
 measures, dashboard pages, business insight, and decisions for the Director.**
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-PBIP%20Project-F2C811)
-![Data](https://img.shields.io/badge/Data-Real%20Company%20Profile-11648A)
+![Data](https://img.shields.io/badge/Data-Company%20Profile%202023--Present-11648A)
 ![Palette](https://img.shields.io/badge/Palette-PT%20MJK%20Brand-EB008B)
-![AI](https://img.shields.io/badge/AI%20Content-None-00ADEE)
+![AI](https://img.shields.io/badge/Approach-Data--Driven-00ADEE)
 
 > PT Modern Jaya Konstruksi has operated as a general EPC contractor since 2023.
 > This project turns its business-development operation into a measurable system:
@@ -15,7 +15,7 @@ measures, dashboard pages, business insight, and decisions for the Director.**
 
 ## Why this project
 
-- **Real data, no AI content.** The track record is the 9 company-profile projects
+- **Company data, data-driven throughout.** The track record is the 9 company-profile projects
   from 2023 to ongoing, transcribed verbatim. Every chart is computed from the
   data tables in this repository. Nothing is AI-generated.
 - **Company identity.** Palette sampled from the PT MJK logo: blue `#11648A`,
@@ -49,7 +49,7 @@ measures, dashboard pages, business insight, and decisions for the Director.**
 | Pipeline Visibility | How big is the pipeline, really? Weighted value, coverage, sector mix, repeat vs new client |
 | Tender Tracking | What falls due in 30 days, what is stalled, where capacity must go |
 | Commercial Performance | At what margin do bids win, where expected profit concentrates |
-| Director Summary | The one-page view: KPIs, priority opportunities, real track record |
+| Director Summary | The one-page view: KPIs, priority opportunities, company track record |
 
 ## DAX measures
 
@@ -73,24 +73,24 @@ expected profit, not headline size.
 ```
 MJK_BI_Insight_Report.pdf        End-to-end insight report (6 pages, 6 charts)
 MJK_BI_Workbook.xlsx             KPI summary, track record, pipeline, bid history
-track_record_compro.csv          Real company-profile projects, 2023-now
+track_record_compro.csv          Company-profile projects, 2023-now
 pipeline_sample.csv              Pipeline template (replace with live data)
 bid_history_sample.csv           Bid history template
-powerbi-dashboard.zip           Power BI Project: unzip, open MJK_BI.pbip in Power BI Desktop
+powerbi/                         Power BI Project: open MJK_BI.pbip in Power BI Desktop
 powerbi_theme_mjk.json           PT MJK brand theme for Power BI
 powerbi_dax_measures.txt         All DAX measures
-*.png                            Report charts
+charts/                          Report charts (PNG)
 ```
 
 ## How to run
 
-Unzip `powerbi-dashboard.zip` and open `powerbi/MJK_BI.pbip` in Power BI Desktop (enable the PBIP and PBIR preview
+Open `powerbi/MJK_BI.pbip` in Power BI Desktop (enable the PBIP and PBIR preview
 features). Data is embedded, so the dashboard opens filled. Replace the pipeline
 table rows with live data for production use; model and measures stay unchanged.
 
 ## Data honesty note
 
-Track record: real, verbatim from the company profile. Forward pipeline: a
+Track record: verbatim from the company profile. Forward pipeline: a
 structured template modeled on the company's proven project types, client
 archetypes, and footprint, sized to the operating ranges stated by Business
 Development (15-25 opportunities, indicative pipeline IDR 100-250 billion),
