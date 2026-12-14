@@ -1,0 +1,7 @@
+{
+  "name": "PT MJK Brand",
+  "dataColors": ["#11648A", "#EB008B", "#00ADEE", "#0B4A66", "#8A97A3", "#57AAC9", "#B8006E", "#1A1A1A"],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#11648A"
+}

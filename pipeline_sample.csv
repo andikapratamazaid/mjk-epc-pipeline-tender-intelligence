@@ -1,0 +1,23 @@
+Opp ID,Project Owner,Sector,Project Type,Location,Stage,Value (IDR B),Win Probability,Expected Margin,Procurement Channel,Tender Deadline,Days in Stage,Weighted Value (IDR B),Expected Gross Profit (IDR B),Priority Score
+OPP-11,Repeat agro-industrial client,Water & Utilities,Water treatment plant expansion,Bogor,Qualified,36.2,0.25,0.148,Repeat order,2027-01-31,27,9.05,1.339,1.339
+OPP-02,Repeat agro-industrial client,Agro-Industrial,Greenhouse construction phase 2,"Cikampek, Karawang",Lead,17.2,0.1,0.106,Direct appointment,2027-02-12,73,1.72,0.182,0.182
+OPP-07,Repeat agro-industrial client,Water & Utilities,RC groundwater tank,"Pantai Indah Kapuk, Jakarta",Qualified,16.5,0.25,0.128,Direct appointment,2027-01-06,58,4.12,0.527,0.528
+OPP-17,Resort operator,Building & Hospitality,Resort civil and architecture works,Bintan,Tender Submitted,16.4,0.55,0.088,Direct appointment,2027-03-16,18,9.02,0.794,0.794
+OPP-14,CPO terminal operator,Marine & Port,Jetty fender and steel pile works,"Kabil, Batam",Proposal,14.3,0.4,0.131,Open tender,2027-01-05,63,5.72,0.749,0.749
+OPP-10,Repeat agro-industrial client,Water & Utilities,RC groundwater tank,Tegal,Qualified,12.0,0.25,0.099,E-procurement,2027-03-07,52,3.0,0.297,0.297
+OPP-01,Repeat agro-industrial client,Agro-Industrial,Greenhouse construction 1 hectare,Bogor,Lead,11.6,0.1,0.126,Repeat order,2027-02-03,65,1.16,0.146,0.146
+OPP-16,Property developer,Building & Hospitality,Villa cluster civil works,"Marina City, Batam",Proposal,11.1,0.4,0.103,Repeat order,2027-03-23,25,4.44,0.457,0.457
+OPP-03,Agro-industrial developer,Agro-Industrial,Cut & fill and land preparation,Sukabumi,Lead,10.4,0.1,0.147,Limited tender,2027-02-11,13,1.04,0.153,0.153
+OPP-05,New agro-industrial client,Agro-Industrial,Greenhouse construction 2 hectare,Garut,Lead,10.0,0.1,0.149,E-procurement,2027-02-14,36,1.0,0.149,0.149
+OPP-18,Property developer,Building & Hospitality,Apartment building package,Batam,Tender Submitted,10.0,0.55,0.127,Limited tender,2027-03-11,51,5.5,0.698,0.698
+OPP-13,Shipyard operator,Marine & Port,Shipyard slipway repair works,"Tanjung Uncang, Batam",Proposal,8.9,0.4,0.133,Limited tender,2027-01-23,20,3.56,0.473,0.473
+OPP-22,Manufacturing client,Industrial,Factory building and utility works,Karawang,Negotiation,7.8,0.75,0.128,Direct appointment,2027-02-16,43,5.85,0.749,0.749
+OPP-09,Industrial estate tenant,Water & Utilities,Electrical works and utility package,"Cikampek, Karawang",Qualified,7.3,0.25,0.102,Open tender,2027-01-26,37,1.82,0.186,0.186
+OPP-20,Industrial estate developer,Infrastructure,Industrial estate infrastructure,Karawang,Tender Submitted,6.4,0.55,0.077,E-procurement,2027-01-14,13,3.52,0.271,0.271
+OPP-08,Regional water utility,Water & Utilities,Water treatment plant,Garut,Qualified,6.3,0.25,0.148,Limited tender,2027-02-04,67,1.58,0.234,0.233
+OPP-12,Port authority,Marine & Port,Jetty and trestle rehabilitation,"Kabil, Batam",Proposal,5.8,0.4,0.133,Direct appointment,2027-03-12,18,2.32,0.309,0.309
+OPP-04,Repeat agro-industrial client,Agro-Industrial,Service building and packing facility,"Tiban, Batam",Lead,5.6,0.1,0.122,Open tender,2027-01-07,69,0.56,0.068,0.068
+OPP-06,Food processing client,Agro-Industrial,Cold storage and service building,Karawang,Qualified,5.6,0.25,0.133,Repeat order,2027-03-22,9,1.4,0.186,0.186
+OPP-21,Manufacturing client,Industrial,Workshop and yard area construction,"Kabil, Batam",Negotiation,5.6,0.75,0.118,Repeat order,2027-03-18,44,4.2,0.496,0.496
+OPP-15,Hospitality developer,Building & Hospitality,Hotel building structure and architecture,Batam,Proposal,4.6,0.4,0.099,E-procurement,2027-03-09,63,1.84,0.182,0.182
+OPP-19,Repeat agro-industrial client,Infrastructure,Road and drainage works,"Cikampek, Karawang",Tender Submitted,3.9,0.55,0.109,Open tender,2027-02-15,37,2.14,0.233,0.234

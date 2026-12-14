@@ -1,0 +1,37 @@
+-- PT MJK Business Intelligence: DAX measures (paste into Power BI Desktop)
+-- Tables expected: Pipeline, BidHistory (from MJK_BI_Workbook.xlsx)
+
+Total Pipeline (IDR B) = SUM ( Pipeline[Value (IDR B)] )
+
+Weighted Pipeline (IDR B) =
+SUMX ( Pipeline, Pipeline[Value (IDR B)] * Pipeline[Win Probability] )
+
+Expected Gross Profit (IDR B) =
+SUMX ( Pipeline, Pipeline[Value (IDR B)] * Pipeline[Win Probability] * Pipeline[Expected Margin] )
+
+Coverage Ratio =
+DIVIDE ( [Weighted Pipeline (IDR B)], 150 )
+
+Late-Stage Share =
+DIVIDE (
+    CALCULATE ( [Total Pipeline (IDR B)],
+        Pipeline[Stage] IN { "Tender Submitted", "Negotiation" } ),
+    [Total Pipeline (IDR B)]
+)
+
+Tenders Due 30D =
+CALCULATE ( COUNTROWS ( Pipeline ),
+    Pipeline[Tender Deadline] <= TODAY () + 30,
+    Pipeline[Tender Deadline] >= TODAY () )
+
+Stalled Opportunities =
+CALCULATE ( COUNTROWS ( Pipeline ), Pipeline[Days in Stage] >= 45 )
+
+Win Rate =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( BidHistory ), BidHistory[Outcome] = "Won" ),
+    COUNTROWS ( BidHistory )
+)
+
+Priority Score =
+Pipeline[Value (IDR B)] * Pipeline[Win Probability] * Pipeline[Expected Margin]

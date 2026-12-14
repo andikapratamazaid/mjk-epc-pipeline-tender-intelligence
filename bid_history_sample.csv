@@ -1,0 +1,19 @@
+Bid ID,Sector,Bid Value (IDR B),Bid Margin,Outcome,Year,Margin Band
+BID-01,Agro-Industrial,15.3,0.12,Won,2025,11-14%
+BID-02,Water & Utilities,7.6,0.098,Won,2026,8-11%
+BID-03,Marine & Port,4.6,0.113,Won,2025,11-14%
+BID-04,Building & Hospitality,13.4,0.098,Won,2026,8-11%
+BID-05,Agro-Industrial,7.7,0.182,Lost,2025,>14%
+BID-06,Water & Utilities,8.3,0.176,Won,2026,>14%
+BID-07,Marine & Port,8.0,0.093,Won,2025,8-11%
+BID-08,Building & Hospitality,13.4,0.081,Won,2026,8-11%
+BID-09,Agro-Industrial,13.3,0.171,Lost,2025,>14%
+BID-10,Water & Utilities,9.4,0.109,Won,2026,8-11%
+BID-11,Marine & Port,3.6,0.092,Won,2025,8-11%
+BID-12,Building & Hospitality,5.5,0.178,Lost,2026,>14%
+BID-13,Agro-Industrial,7.9,0.206,Lost,2025,>14%
+BID-14,Water & Utilities,15.5,0.128,Won,2026,11-14%
+BID-15,Marine & Port,5.6,0.206,Lost,2025,>14%
+BID-16,Building & Hospitality,3.5,0.1,Won,2026,8-11%
+BID-17,Agro-Industrial,7.0,0.191,Lost,2025,>14%
+BID-18,Water & Utilities,7.3,0.126,Lost,2026,11-14%
