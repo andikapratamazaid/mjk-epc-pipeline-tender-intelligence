@@ -1,4 +1,4 @@
-# EPC Pipeline & Tender Intelligence - PT Modern Jaya Konstruksi
+# EPC Pipeline & Tender Intelligence — PT Modern Jaya Konstruksi
 
 **Power BI business intelligence for pipeline visibility, tender tracking, and
 commercial performance, built end to end: company data, semantic model, DAX
@@ -7,23 +7,12 @@ measures, dashboard pages, business insight, and decisions for the Director.**
 ![Power BI](https://img.shields.io/badge/Power%20BI-PBIP%20Project-F2C811)
 ![Data](https://img.shields.io/badge/Data-Company%20Profile%202023--Present-11648A)
 ![Palette](https://img.shields.io/badge/Palette-PT%20MJK%20Brand-EB008B)
-![AI](https://img.shields.io/badge/Approach-Data--Driven-00ADEE)
+![Approach](https://img.shields.io/badge/Approach-Data--Driven-00ADEE)
 
 > PT Modern Jaya Konstruksi has operated as a general EPC contractor since 2023.
 > This project turns its business-development operation into a measurable system:
 > every opportunity, tender deadline, and margin decision in one dashboard.
 
-## Why this project
-
-- **Company data, data-driven throughout.** The track record is the 9 company-profile projects
-  from 2023 to ongoing, transcribed verbatim. Every chart is computed from the
-  data tables in this repository. Nothing is AI-generated.
-- **Company identity.** Palette sampled from the PT MJK logo: blue `#11648A`,
-  magenta `#EB008B`, sky `#00ADEE`.
-- **Business insight, end to end.** Data model, DAX, dashboard, findings, and
-  recommended decisions, not just visuals.
-- **Effective and high-quality.** Probability-weighted pipeline, priority scoring,
-  and a margin guardrail derived from bid history.
 
 ## Headline insight
 
