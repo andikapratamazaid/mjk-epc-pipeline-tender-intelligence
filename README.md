@@ -1,4 +1,4 @@
-# EPC Pipeline & Tender Intelligence — PT Modern Jaya Konstruksi
+# EPC Pipeline & Tender Intelligence - PT Modern Jaya Konstruksi
 
 **Power BI business intelligence for pipeline visibility, tender tracking, and
 commercial performance, built end to end: company data, semantic model, DAX
